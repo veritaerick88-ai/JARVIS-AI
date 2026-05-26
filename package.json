@@ -55,7 +55,7 @@
     "node-window-manager": "^2.2.4",
     "pdf-parse": "^2.4.5",
     "prismjs": "^1.30.0",
-    "puppeteer": "^25.0.4",
+    "puppeteer": "^25.1.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2",
     "qrcode.react": "^4.2.0",
